@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="User services with Excel" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-28T23:05:50.749Z" hostname="SQAMED-SQA-4939" time="12.867">
+  <properties/>
+  <testcase name="Manage user using Excel data" classname="User services with Excel" time="12.867"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
